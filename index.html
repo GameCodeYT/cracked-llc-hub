@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cracked LLC · jonacracked</title>
+  <link rel="icon" type="image/png" href="assets/raccoon-crown.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img class="brand-icon" src="assets/raccoon-crown.png" alt="Icono Cracked LLC" />
+        <span>Cracked <span>LLC</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#musica">Música</a>
+        <a href="#enlaces">Enlaces</a>
+        <a href="#texturas">Texturas</a>
+        <a href="#publicar">Publicar</a>
+        <a href="#comunidad">Créditos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="container hero-copy" style="width: 100%; padding: 0;">
+        <span class="eyebrow">jonacracked · Cracked LLC</span>
+        <h1>El hub oficial de jonacracked.</h1>
+        <p>
+          Directos, clips, comunidad y packs de texturas de Minecraft para <strong>1.8.9</strong>
+          y <strong>1.20+</strong> bajo el sello de <strong>Cracked LLC</strong>.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.twitch.tv/jonacracked" target="_blank" rel="noopener noreferrer">
+            Ir a Twitch
+          </a>
+          <a class="btn btn-secondary" href="https://www.tiktok.com/@jonacrackedlive" target="_blank" rel="noopener noreferrer">
+            Ir a TikTok
+          </a>
+          <a class="btn btn-secondary" href="#texturas">
+            Ver texturas
+          </a>
+        </div>
+      </div>
+
+      <aside class="mascot-frame" aria-label="Mascota oficial de Cracked LLC">
+        <img class="mascot-img" src="assets/raccoon-crown.png" alt="Mapache coronado de Cracked LLC" />
+        <span class="mascot-label">Cracked LLC · jonacracked</span>
+      </aside>
+    </section>
+
+    <section id="musica" class="section reveal">
+      <div class="container">
+        <div class="music-box">
+          <div class="music-info">
+            <h2 id="track-title">Maluma — Sobrio</h2>
+            <p id="music-detail">Reguetón · Música de fondo</p>
+          </div>
+          <div class="music-controls">
+            <button id="prev-track-btn" class="btn btn-secondary" type="button">Anterior</button>
+            <button id="play-music-btn" class="btn btn-primary" type="button">Reproducir música</button>
+            <button id="next-track-btn" class="btn btn-secondary" type="button">Siguiente</button>
+            <span id="music-state" class="music-badge">En pausa</span>
+            <label class="volume-wrap">
+              Volumen
+              <input id="music-volume" type="range" min="0" max="100" value="15" />
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="enlaces" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Redes y comunidad</h2>
+            <p class="section-subtitle">Canales principales de jonacracked y acceso al servidor.</p>
+          </div>
+        </div>
+
+        <div class="links-grid">
+          <a class="link-card" href="https://www.twitch.tv/jonacracked" target="_blank" rel="noopener noreferrer">
+            <div class="link-meta">
+              <h3>Twitch</h3>
+              <p>Transmisiones en vivo y partidas con la comunidad.</p>
+            </div>
+            <span class="link-handle">twitch.tv/jonacracked →</span>
+          </a>
+
+          <a class="link-card" href="https://www.tiktok.com/@jonacrackedlive" target="_blank" rel="noopener noreferrer">
+            <div class="link-meta">
+              <h3>TikTok</h3>
+              <p>Clips rápidos, jugadas destacadas y novedades.</p>
+            </div>
+            <span class="link-handle">@jonacrackedlive →</span>
+          </a>
+
+          <a class="link-card" href="#discord">
+            <div class="link-meta">
+              <h3>Discord</h3>
+              <p>Comunidad, avisos de directos y soporte del servidor.</p>
+            </div>
+            <span class="link-handle">Comunidad oficial →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="texturas" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Texturas de Minecraft</h2>
+            <p class="section-subtitle">Cambia entre 1.8.9 y 1.20+ para consultar los packs.</p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Versiones de Minecraft">
+            <button class="tab-btn active" type="button" data-version="1.8.9">Minecraft 1.8.9</button>
+            <button class="tab-btn" type="button" data-version="1.20+">Minecraft 1.20+</button>
+          </div>
+        </div>
+
+        <div id="packs-container" class="packs-grid"></div>
+      </div>
+    </section>
+
+    <section id="publicar" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Zona de publicación · jonacracked</h2>
+            <p class="section-subtitle">
+              Acceso protegido con contraseña para añadir packs a 1.8.9 o 1.20+ sin tocar código.
+            </p>
+          </div>
+        </div>
+
+        <div class="creator-panel">
+          <div id="auth-box">
+            <span class="credit-tag">Acceso creador</span>
+            <p class="pack-notes">
+              Introduce tu contraseña de creador para abrir el panel de texturas de 1.8.9 y 1.20+.
+            </p>
+            <div class="auth-row">
+              <input
+                id="creator-password"
+                class="input"
+                type="password"
+                placeholder="Contraseña del panel"
+                autocomplete="current-password"
+              />
+              <button id="unlock-btn" class="btn btn-primary" type="button">
+                Desbloquear panel
+              </button>
+            </div>
+          </div>
+
+          <div id="publisher-box" style="display: none;">
+            <div class="section-header" style="margin-bottom: 8px;">
+              <div>
+                <span class="credit-tag">Sesión activa · jonacracked</span>
+                <h3 class="pack-title">Publicar nuevo pack de texturas</h3>
+              </div>
+              <button id="lock-btn" class="btn btn-secondary" type="button">
+                Bloquear panel
+              </button>
+            </div>
+
+            <form id="pack-form" class="form-grid">
+              <div class="form-field">
+                <label for="pack-version">Versión de Minecraft</label>
+                <select id="pack-version" class="select" required>
+                  <option value="1.8.9">Minecraft 1.8.9</option>
+                  <option value="1.20+">Minecraft 1.20+</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="pack-name">Nombre del pack</label>
+                <input
+                  id="pack-name"
+                  class="input"
+                  type="text"
+                  placeholder="Ej. Cracked Violet 16x"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="pack-style">Estilo</label>
+                <input
+                  id="pack-style"
+                  class="input"
+                  type="text"
+                  placeholder="Ej. PvP / Clean"
+                  value="PvP / Clean"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="pack-res">Resolución</label>
+                <input
+                  id="pack-res"
+                  class="input"
+                  type="text"
+                  placeholder="Ej. 16x o 32x"
+                  value="16x"
+                />
+              </div>
+
+              <div class="form-field full">
+                <label for="pack-url">Enlace de descarga (Drive, MediaFire o enlace directo)</label>
+                <input
+                  id="pack-url"
+                  class="input"
+                  type="url"
+                  placeholder="https://..."
+                  required
+                />
+              </div>
+
+              <div class="form-field full">
+                <label for="pack-notes">Descripción corta</label>
+                <input
+                  id="pack-notes"
+                  class="input"
+                  type="text"
+                  placeholder="Espadas cortas, cielo morado, buen FPS..."
+                />
+              </div>
+
+              <div class="form-field full">
+                <div class="actions">
+                  <button class="btn btn-primary" type="submit">
+                    Añadir a la web
+                  </button>
+                  <button id="copy-json-btn" class="btn btn-secondary" type="button">
+                    Copiar JSON actualizado
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <p id="panel-feedback" class="panel-feedback"></p>
+            <pre id="json-output" class="json-preview"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="comunidad" class="section reveal">
+      <div class="container credits-grid">
+        <div class="info-box">
+          <span class="credit-tag">Proyecto y canal</span>
+          <p>
+            Espacio oficial dedicado a <strong>jonacracked</strong> y <strong>Cracked LLC</strong>,
+            con enfoque limpio, directo y centrado en su comunidad.
+          </p>
+        </div>
+
+        <div class="info-box">
+          <span class="credit-tag">Desarrollo y soporte</span>
+          <p>
+            Maquetación y soporte técnico por <strong>GwynbleiddX</strong>
+            (Discord: <strong>limitedbreaker</strong>).
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Cracked LLC · jonacracked</span>
+      <div class="footer-links">
+        <a href="https://www.twitch.tv/jonacracked" target="_blank" rel="noopener noreferrer">Twitch</a>
+        <a href="https://www.tiktok.com/@jonacrackedlive" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="#discord">Discord</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1) Reproductor de música
+    const TRACKS = [
+      {
+        title: "Maluma — Sobrio",
+        subtitle: "Reguetón · Música de fondo",
+        file: "assets/maluma-sobrio.mp3"
+      },
+      {
+        title: "Tema de Bachata",
+        subtitle: "Bachata · Música de fondo",
+        file: "assets/bachata-tema.mp3"
+      }
+    ];
+
+    const titleEl = document.getElementById("track-title");
+    const playBtn = document.getElementById("play-music-btn");
+    const prevBtn = document.getElementById("prev-track-btn");
+    const nextBtn = document.getElementById("next-track-btn");
+    const stateEl = document.getElementById("music-state");
+    const detailEl = document.getElementById("music-detail");
+    const volumeInput = document.getElementById("music-volume");
+
+    const mp3Audio = new Audio();
+    volumeInput.value = "15";
+    mp3Audio.volume = 0.15;
+
+    let currentIndex = 0;
+    let playing = false;
+
+    function loadTrack(index, autoPlay = false) {
+      currentIndex = (index + TRACKS.length) % TRACKS.length;
+      const track = TRACKS[currentIndex];
+      mp3Audio.src = track.file;
+      titleEl.textContent = track.title;
+      detailEl.textContent = track.subtitle;
+
+      if (autoPlay) {
+        startPlayback();
+      }
+    }
+
+    async function startPlayback() {
+      try {
+        await mp3Audio.play();
+        playing = true;
+        playBtn.textContent = "Pausar música";
+        stateEl.textContent = "Sonando";
+      } catch {
+        playing = false;
+        playBtn.textContent = "Reproducir música";
+        stateEl.textContent = "En pausa";
+        detailEl.textContent = TRACKS[currentIndex].subtitle;
+      }
+    }
+
+    function pausePlayback() {
+      mp3Audio.pause();
+      playing = false;
+      playBtn.textContent = "Reproducir música";
+      stateEl.textContent = "En pausa";
+    }
+
+    volumeInput.addEventListener("input", () => {
+      mp3Audio.volume = Number(volumeInput.value) / 100;
+    });
+
+    playBtn.addEventListener("click", () => {
+      if (playing) {
+        pausePlayback();
+      } else {
+        startPlayback();
+      }
+    });
+
+    prevBtn.addEventListener("click", () => {
+      loadTrack(currentIndex - 1, playing);
+    });
+
+    nextBtn.addEventListener("click", () => {
+      loadTrack(currentIndex + 1, playing);
+    });
+
+    mp3Audio.addEventListener("ended", () => {
+      loadTrack(currentIndex + 1, true);
+    });
+
+    loadTrack(0, false);
+
+    // 2) Pestañas de texturas 1.8.9 / 1.20+
+    const FALLBACK_PACKS = {
+      "1.8.9": [
+        {
+          name: "Cracked PvP 16x",
+          style: "PvP / Clean",
+          resolution: "16x",
+          notes: "Espadas cortas, partículas limpias y acentos morados.",
+          url: "https://www.twitch.tv/jonacracked"
+        },
+        {
+          name: "Crown Obsidian 32x",
+          style: "Minimal / Dark",
+          resolution: "32x",
+          notes: "Enfocada en visibilidad limpia y rendimiento.",
+          url: "https://www.tiktok.com/@jonacrackedlive"
+        }
+      ],
+      "1.20+": [
+        {
+          name: "Cracked Vanilla+ 16x",
+          style: "Survival / Clean",
+          resolution: "16x",
+          notes: "Estética oscura limpia y bloques modernos.",
+          url: "https://www.twitch.tv/jonacracked"
+        },
+        {
+          name: "Violet Shadow 32x",
+          style: "Minimal / Dark",
+          resolution: "32x",
+          notes: "Acentos morados sutiles para mundos recientes.",
+          url: "https://www.tiktok.com/@jonacrackedlive"
+        }
+      ]
+    };
+
+    let catalog = FALLBACK_PACKS;
+    let activeVersion = "1.8.9";
+    const container = document.getElementById("packs-container");
+    const buttons = document.querySelectorAll(".tab-btn");
+
+    function renderPacks(version) {
+      const list = catalog[version] || [];
+      container.innerHTML = list
+        .map(
+          (pack) => `
+          <article class="pack-card">
+            <div>
+              <div class="pack-top">
+                <h3 class="pack-title">${pack.name}</h3>
+                <span class="badge">${pack.style || version}</span>
+              </div>
+              <p class="pack-notes">${pack.notes || ""}</p>
+            </div>
+            <div class="pack-footer">
+              <span class="pack-res">Versión ${version} · ${pack.resolution || "Pack"}</span>
+              <a class="pack-dl" href="${pack.url}" target="_blank" rel="noopener noreferrer">
+                Obtener pack →
+              </a>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeVersion = btn.dataset.version;
+        buttons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderPacks(activeVersion);
+      });
+    });
+
+    fetch("packs.json")
+      .then((res) => (res.ok ? res.json() : Promise.reject()))
+      .then((data) => {
+        catalog = data;
+        renderPacks(activeVersion);
+        refreshJsonPreview();
+      })
+      .catch(() => {
+        renderPacks(activeVersion);
+        refreshJsonPreview();
+      });
+
+    // 3) Acceso con contraseña y formulario de publicación
+    const PANEL_PASSCODE = "JonaCracked#2027@";
+    const SESSION_KEY = "cracked_creator_unlocked_v1";
+
+    const authBox = document.getElementById("auth-box");
+    const publisherBox = document.getElementById("publisher-box");
+    const passwordInput = document.getElementById("creator-password");
+    const unlockBtn = document.getElementById("unlock-btn");
+    const lockBtn = document.getElementById("lock-btn");
+    const packForm = document.getElementById("pack-form");
+    const feedbackEl = document.getElementById("panel-feedback");
+    const jsonOutputEl = document.getElementById("json-output");
+    const copyJsonBtn = document.getElementById("copy-json-btn");
+
+    function refreshJsonPreview() {
+      if (jsonOutputEl) {
+        jsonOutputEl.textContent = JSON.stringify(catalog, null, 2);
+      }
+    }
+
+    function setUnlocked(unlocked) {
+      if (unlocked) {
+        sessionStorage.setItem(SESSION_KEY, "1");
+        authBox.style.display = "none";
+        publisherBox.style.display = "block";
+        refreshJsonPreview();
+      } else {
+        sessionStorage.removeItem(SESSION_KEY);
+        publisherBox.style.display = "none";
+        authBox.style.display = "block";
+        passwordInput.value = "";
+      }
+    }
+
+    unlockBtn.addEventListener("click", () => {
+      if (passwordInput.value === PANEL_PASSCODE) {
+        setUnlocked(true);
+        feedbackEl.textContent = "Panel desbloqueado. Ya puedes añadir packs a 1.8.9 o 1.20+.";
+      } else {
+        alert("Contraseña incorrecta.");
+      }
+    });
+
+    passwordInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        unlockBtn.click();
+      }
+    });
+
+    lockBtn.addEventListener("click", () => {
+      setUnlocked(false);
+    });
+
+    packForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const version = document.getElementById("pack-version").value;
+      const name = document.getElementById("pack-name").value.trim();
+      const style = document.getElementById("pack-style").value.trim() || version;
+      const resolution = document.getElementById("pack-res").value.trim() || "16x";
+      const url = document.getElementById("pack-url").value.trim();
+      const notes = document.getElementById("pack-notes").value.trim();
+
+      if (!name || !url) return;
+
+      if (!Array.isArray(catalog[version])) {
+        catalog[version] = [];
+      }
+
+      catalog[version].unshift({
+        name,
+        style,
+        resolution,
+        notes,
+        url
+      });
+
+      activeVersion = version;
+      buttons.forEach((b) => {
+        b.classList.toggle("active", b.dataset.version === activeVersion);
+      });
+      renderPacks(activeVersion);
+      refreshJsonPreview();
+
+      packForm.reset();
+      document.getElementById("pack-style").value = "PvP / Clean";
+      document.getElementById("pack-res").value = "16x";
+      feedbackEl.textContent = `Pack "${name}" añadido a ${version}.`;
+    });
+
+    copyJsonBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(JSON.stringify(catalog, null, 2));
+        feedbackEl.textContent = "JSON copiado al portapapeles.";
+      } catch {
+        feedbackEl.textContent = "Selecciona y copia el JSON desde el cuadro de abajo.";
+      }
+    });
+
+    if (sessionStorage.getItem(SESSION_KEY) === "1") {
+      setUnlocked(true);
+    }
+
+    // 4) Animación suave al hacer scroll
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>

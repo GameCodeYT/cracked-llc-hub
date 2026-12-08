@@ -1,0 +1,34 @@
+{
+  "1.8.9": [
+    {
+      "name": "Cracked PvP 16x",
+      "style": "PvP / Clean",
+      "resolution": "16x",
+      "notes": "Espadas cortas, partículas limpias y cielo oscuro en tonos morados.",
+      "url": "https://www.twitch.tv/jonacracked"
+    },
+    {
+      "name": "Crown Obsidian 32x",
+      "style": "Minimal / Dark",
+      "resolution": "32x",
+      "notes": "Enfocada en rendimiento y visibilidad clara en partidas rápidas.",
+      "url": "https://www.tiktok.com/@jonacrackedlive"
+    }
+  ],
+  "1.20+": [
+    {
+      "name": "Cracked Vanilla+ 16x",
+      "style": "Survival / Clean",
+      "resolution": "16x",
+      "notes": "Interfaz oscura refinada y bloques fieles al estilo moderno.",
+      "url": "https://www.twitch.tv/jonacracked"
+    },
+    {
+      "name": "Violet Shadow 32x",
+      "style": "Minimal / Dark",
+      "resolution": "32x",
+      "notes": "Acentos morados sutiles para sesiones en directo y mundos recientes.",
+      "url": "https://www.tiktok.com/@jonacrackedlive"
+    }
+  ]
+}
